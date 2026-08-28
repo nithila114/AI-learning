@@ -18,7 +18,7 @@ Answer these four prompts to build your reflection:
 
 State your answer plainly. Can machines think? Yes, no, maybe, it depends — pick one and own it.
 
-*Write here...*
+I don't think machines can think because the thing about humans is that they have a lot of original thoughts, and that's what makes humans human. AI however can only pull from what it already knows. it  cannot create its own ideas or inventions, and it can't be unique. When you ask AI something, it is pulling from a bunch of sources that already exist. And while it is true that humans do this too, they do refer to a lot of existing sources online and things that have already been said whether it be through the people they surround themselves with or online, and base what they say off of that. However thats not always the case, humans can form original thoughts which AI cannot. So I don't think machines can think. They can only cite incredibly well, so well that it seems like it's their own ideas. Machines are basically really good at plagiarizing.
 
 ---
 
