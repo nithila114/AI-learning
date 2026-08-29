@@ -26,19 +26,24 @@ Write down your observations below. Compare the two outputs side by side:
 
 | Criteria | Vague Prompt Output | Specific Prompt Output |
 |---|---|---|
-| Specificity of advice | | |
-| Usefulness (would you actually use it?) | | |
-| Length and detail | | |
-| Tone and personalization | | |
-| Actionability | | |
+| Specificity of advice: |the vague prompt merely suggested multiple studyiong techniques but didnt explain them.|The specific prompt gave me techniques, and explained the point of the technique in extreme detail |
+| Usefulness (would you actually use it?) | I would not use it because most of it is common sense |I would use it because it is very tailored and specific to biology |
+| Length and detail | A lot shorter, only a few sections|Long, broken down into organized sections |
+| Tone and personalization |Neutral Tone| Academic tone |
+| Actionability | None|Due to the time table as well as the useful specifc tips on how not to be on your phone, it is actionable  |
 
 ### Step 4: Answer These Questions
 
 1. **Which output would you actually use? Why?**
+I would use the second one because although it does not know the content Chatgpt was very thorough on how to organize all the content for the test and put a clear plan forwards instead of suggesting multiple ideas and plans like the vague prompt
 
 2. **What exactly made the second prompt better?** List the specific words/phrases in the prompt that forced the AI to be more specific.
+I'm a university student 
+in 2 weeks. I have 3 hours 
+with specific study techniques backed by research
 
-3. **What's your biggest takeaway from this comparison?** One sentence.
+3. **What's your biggest takeaway from this comparison?
+To include context in your prompt so that the AI can be more personalized
 
 ---
 
