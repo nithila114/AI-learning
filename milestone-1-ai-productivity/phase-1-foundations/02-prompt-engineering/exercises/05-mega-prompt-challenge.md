@@ -40,26 +40,27 @@ Build a mega-prompt that takes a topic and available time → outputs a complete
 Use this skeleton (fill in all `[...]` parts):
 
 ```
-You are a [ROLE/DESCRIPTION]. I will provide [INPUT TYPE]. Your task is to produce [OUTPUT TYPE] following these steps:
+You are a [life coach]. I will provide [topics that I want to study/learn and my avalible timings]. Your task is to produce [a study session plan including techniques, breaks, and tesing] following these steps:
 
-1. First, [STEP 1]
-2. Then, [STEP 2]
-3. Finally, [STEP 3 - add more steps if needed]
+1. First, find research on the best type of study methos to use 
+2. Then, Use my avaliable times and create study blocks and incorportate study tecnhniques into them
+3. Finally, make sure to give a day by day study plan structure that is organized and easy to read
 
 Context:
-- [CONTEXT POINT 1]
-- [CONTEXT POINT 2]
-- [CONTEXT POINT 3 - at least 3 context points]
+- Use research to choose the most effective methods
+- create a timetable
+- include periods where I get to test my knowledge
+- make sure all of my study time is within the avaliable times
+- disperse my study time throuhgout the day because I study for one long period of time, I dont retain information well
+- account for dailt activities like hanging out with friends in the evening as well as meals
 
 Constraints:
-- Format: [FORMAT REQUIREMENT]
-- Length: [LENGTH]
-- Tone: [TONE]
-- Do NOT: [PROHIBITED BEHAVIORS - at least 2]
+- Format: A detailed schedule with specific times
+- Length: no more than 500 words
+- Tone: professional and motivational
+- Do NOT: use vague descrptionss - tell me exactly what I would do 
 
-If [EDGE CASE], then [ALTERNATE BEHAVIOR].
 
-Here is my [INPUT TYPE]: [PLACEHOLDER]
 ```
 
 ---
@@ -92,12 +93,16 @@ Before you finish, verify your mega-prompt:
 After testing, answer:
 
 1. What was the hardest part of building a reusable mega-prompt?
+The hardest part was helping the AI go through the thought process. Some prompts (like the one I did) are simple, so it is hard guiding the AI through a process that seems so simple.
 
 2. What did you learn from testing with different placeholder values?
+Placeholders are helpful when creating a template that you can use again. Depending on the prompt placeholders can be either specific, vague, or have multiple options
 
 3. How would you improve this mega-prompt after using it 10 times?
+- I would ask it to make each day more detailed, it gives a rough schedule with vague details instead of explanining what I should do at each time and why
 
 4. What other workflows in your life would benefit from a mega-prompt?
+drafting an email
 
 ---
 
