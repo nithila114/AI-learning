@@ -98,7 +98,7 @@ Constraints:
 
 **What did you change and why?**
 
-ChatGPT tends to be vauge so instead of saying be more specific, I explained how it could be more specific. I also remphasized the format and the word count. 
+(Ans) ChatGPT tends to be vauge so instead of saying be more specific, I explained how it could be more specific. I also remphasized the format and the word count. 
 
 ### Prompt optimized for Claude:
 
@@ -128,16 +128,17 @@ Constraints:
 
 **What did you change and why?**
 
-I explained the format because that was the only thing I didnt like about the claude answe
+(Ans) I explained the format because that was the only thing I didnt like about the claude answe
+
 ---
 
 ## Key Observations
 
 1. Which model performed better for YOUR specific use case? Why do you think that is?
-Claude because it is more specific and tend to understand the prompt better even if I miss out on some details in my prompt
+- (Ans) Claude because it is more specific and tend to understand the prompt better even if I miss out on some details in my prompt
 
 2. What's a "personality" difference you noticed between ChatGPT and Claude?
-Chat is a lot more fluffier, it uses a lot more words than needed and sometimes has trouble listening to the prompt, where as claude is more concise
+- (Ans) Chat is a lot more fluffier, it uses a lot more words than needed and sometimes has trouble listening to the prompt, where as claude is more concise
 
 3. If you could only use one model for this type of prompt forever, which would you pick?
 
