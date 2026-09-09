@@ -93,16 +93,16 @@ Before you finish, verify your mega-prompt:
 After testing, answer:
 
 1. What was the hardest part of building a reusable mega-prompt?
-The hardest part was helping the AI go through the thought process. Some prompts (like the one I did) are simple, so it is hard guiding the AI through a process that seems so simple.
+- (Ans) The hardest part was helping the AI go through the thought process. Some prompts (like the one I did) are simple, so it is hard guiding the AI through a process that seems so simple.
 
 2. What did you learn from testing with different placeholder values?
-Placeholders are helpful when creating a template that you can use again. Depending on the prompt placeholders can be either specific, vague, or have multiple options
+- (Ans) Placeholders are helpful when creating a template that you can use again. Depending on the prompt placeholders can be either specific, vague, or have multiple options
 
 3. How would you improve this mega-prompt after using it 10 times?
-- I would ask it to make each day more detailed, it gives a rough schedule with vague details instead of explanining what I should do at each time and why
+- (Ans) I would ask it to make each day more detailed, it gives a rough schedule with vague details instead of explanining what I should do at each time and why
 
 4. What other workflows in your life would benefit from a mega-prompt?
-drafting an email
+- (Ans) drafting an email
 
 ---
 
